@@ -1,16 +1,96 @@
-## Hi there 👋
+# Hi, I'm Hamza Isani 👋
 
-<!--
-**Hamza-Isani/Hamza-Isani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Cybersecurity Analyst | SOC Analyst | IT Graduate
 
-Here are some ideas to get you started:
+I am an Information Technology graduate specialising in Cybersecurity, with a strong interest in Security Operations, Threat Detection, Network Security and Incident Response.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building practical cybersecurity projects that apply technical concepts to real-world security challenges. My focus is on continuously developing my skills in security monitoring, log analysis, Python automation and defensive security.
+
+---
+
+## 🛡️ Technical Skills
+
+**Cybersecurity**
+- Security Monitoring and Log Analysis
+- Intrusion Detection and Threat Detection
+- Network Security
+- Vulnerability Assessment
+- Honeypot Deployment
+- Incident Investigation
+
+**Programming and Tools**
+- Python
+- Pandas
+- Streamlit
+- Git and GitHub
+- Linux and Windows
+- Wireshark
+- Suricata
+- Cowrie
+- Kibana
+- Cisco Packet Tracer
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Python SOC Log Analyser
+A Python-based security monitoring tool that analyses authentication logs and identifies suspicious login activity.
+
+- Implemented four security detection rules.
+- Detects brute-force attempts, password spraying, unusual login times and successful logins following failed attempts.
+- Generates JSON and CSV security reports.
+- Includes an interactive Streamlit dashboard.
+- Includes six automated tests.
+
+[View Project](https://github.com/Hamza-Isani/Python-SOC-Log-Analyser)
+
+### 2. Honeypot Deployment and ML-Based Attack Monitoring
+**Project Leader | Eduvos | 2026**
+
+A group cybersecurity project focused on deploying honeypots to observe and analyse malicious activity in an IoT-inspired environment.
+
+- Led the project from planning through implementation and demonstration.
+- Worked with T-Pot, Cowrie, Dionaea, Suricata and Kibana.
+- Analysed attack activity and authentication attempts.
+- Presented the working honeypot environment.
+- Awarded 1st Place / Best Project at the project showcase.
+
+### 3. Ethical Hacking and Internal Network Penetration Testing
+An individual practical project focused on understanding internal network security, identifying potential vulnerabilities and assessing network exposure.
+
+---
+
+## 🎓 Education
+
+**Bachelor of Information Technology – Cybersecurity**  
+Eduvos
+
+**Higher Certificate in Information Systems – Software Development**  
+Eduvos
+
+---
+
+## 📈 Currently Developing
+
+- Security Operations Centre (SOC) skills
+- Python security automation
+- Windows event log analysis
+- Threat intelligence
+- Incident detection and investigation
+
+---
+
+## 🤝 Career Interests
+
+I am interested in entry-level opportunities in:
+
+- Security Operations (SOC)
+- Cybersecurity Analysis
+- Threat Detection and Monitoring
+- Network Security
+- IT Graduate Programmes
+
+---
+
+*Always learning, building and improving my cybersecurity skills.*
