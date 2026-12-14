@@ -44,7 +44,27 @@ I enjoy building practical cybersecurity projects that apply technical concepts 
 
 ## 🚀 Featured Projects
 
-### 1. Python SOC Log Analyser
+### 1. Windows SOC Monitoring and Threat Detection Lab
+
+**Python | Windows Security Logs | Streamlit | Pandas | Pytest**
+
+A Python-based SOC monitoring solution that collects and analyses Windows Security events to identify suspicious authentication activity.
+
+- Implemented five security detection rules, including brute-force detection, password spraying and account lockout monitoring.
+- Developed a Windows Security event collector using `wevtutil`.
+- Built an interactive Streamlit dashboard for alert monitoring and investigation.
+- Generated structured CSV and JSON security reports.
+- Achieved 9 passing automated tests.
+- Successfully collected and analysed real Windows Security events.
+
+[View Project](https://github.com/Hamza-Isani/Windows-SOC-Monitoring-Lab)
+
+---
+
+### 2. Python SOC Log Analyser
+
+**Python | Pandas | Streamlit | JSON | CSV**
+
 A Python-based security monitoring tool that analyses authentication logs and identifies suspicious login activity.
 
 - Implemented four security detection rules.
@@ -55,7 +75,10 @@ A Python-based security monitoring tool that analyses authentication logs and id
 
 [View Project](https://github.com/Hamza-Isani/Python-SOC-Log-Analyser)
 
-### 2. Honeypot Deployment and ML-Based Attack Monitoring
+---
+
+### 3. Honeypot Deployment and ML-Based Attack Monitoring
+
 **Project Leader | Eduvos | 2026**
 
 A group cybersecurity project focused on deploying honeypots to observe and analyse malicious activity in an IoT-inspired environment.
@@ -66,8 +89,12 @@ A group cybersecurity project focused on deploying honeypots to observe and anal
 - Presented the working honeypot environment.
 - Awarded 1st Place / Best Project at the project showcase.
 
-### 3. Ethical Hacking and Internal Network Penetration Testing
+---
+
+### 4. Ethical Hacking and Internal Network Penetration Testing
+
 An individual practical project focused on understanding internal network security, identifying potential vulnerabilities and assessing network exposure.
+
 
 ---
 
